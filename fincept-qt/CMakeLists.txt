@@ -1442,6 +1442,7 @@ set(SCREEN_SOURCES
     src/screens/equity_research/EquityPeersTab.cpp
     src/screens/equity_research/EquityNewsTab.cpp
     src/screens/equity_research/EquitySentimentTab.cpp
+    src/screens/equity_research/EquityAiResearchTab.cpp
 
     # Portfolio
     src/screens/portfolio/PortfolioScreen.cpp
@@ -1713,6 +1714,7 @@ set_source_files_properties(
     src/screens/fno/MultiStraddleChart.cpp
     src/screens/fno/ScreenerSubTab.cpp
     src/screens/economics/EconomicsScreen.cpp
+    src/screens/equity_research/EquityAiResearchTab.cpp
     src/screens/equity_research/EquityAnalysisTab.cpp
     src/screens/equity_research/EquityFinancialsTab.cpp
     src/screens/equity_research/EquityNewsTab.cpp

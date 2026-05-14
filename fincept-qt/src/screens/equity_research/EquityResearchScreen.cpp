@@ -13,6 +13,7 @@
 #include "screens/equity_research/EquitySentimentTab.h"
 #include "screens/equity_research/EquityTalippTab.h"
 #include "screens/equity_research/EquityTechnicalsTab.h"
+#include "screens/equity_research/EquityAiResearchTab.h"
 #include "services/equity/EquityResearchService.h"
 #include "ui/theme/Theme.h"
 
@@ -103,6 +104,7 @@ void EquityResearchScreen::build_ui() {
     peers_tab_ = new EquityPeersTab;
     news_tab_ = new EquityNewsTab;
     sentiment_tab_ = new EquitySentimentTab;
+    ai_research_tab_ = new EquityAiResearchTab;
 
     tab_widget_->addTab(overview_tab_, "Overview");
     tab_widget_->addTab(financials_tab_, "Financials");
@@ -112,6 +114,7 @@ void EquityResearchScreen::build_ui() {
     tab_widget_->addTab(peers_tab_, "Peers");
     tab_widget_->addTab(news_tab_, "News");
     tab_widget_->addTab(sentiment_tab_, "Sentiment");
+    tab_widget_->addTab(ai_research_tab_, "AI Research");
 
     connect(tab_widget_, &QTabWidget::currentChanged, this, &EquityResearchScreen::on_tab_changed);
 
@@ -232,6 +235,9 @@ void EquityResearchScreen::on_tab_changed(int index) {
             break;
         case 7:
             sentiment_tab_->set_symbol(current_symbol_);
+            break;
+        case 8:
+            ai_research_tab_->set_symbol(current_symbol_);
             break;
         default:
             break;
